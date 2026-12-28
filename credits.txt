@@ -1,0 +1,340 @@
+CineMove 运镜图鉴
+=================
+
+本图鉴以九组三维场景制作 150 条演示，含 56 条影视经典。各条使用虚拟相机、独立场景动画或画面处理呈现。
+这是一套教学选集，包含基础手法、方向与节奏变化、组合路径。中英文标题含便于搜索的描述性名称。
+解说与视频分别为本项目编写、制作。页面未剪用商业电影片段。执行和观看均无需连接外部视频平台。
+
+术语与动作参考
+- StudioBinder · Camera Movements
+  https://www.studiobinder.com/camera-shots/camera-movements/
+- StudioBinder · The Dolly Zoom Shot
+  https://www.studiobinder.com/camera-shots/camera-movements/dolly-zoom-shot/
+- DJI · Introduction to QuickShots via DJI GO 4
+  https://support.dji.com/help/content?customId=en-us03400006483&documentType=artical&encryptId=bbfZ8NJ5CR9kiuNrmPjjRw%25253D%25253D&lang=en&paperDocType=paper&re=US&spaceId=34
+
+场景资产与制作说明
+- 「异星探索」与「雨夜来客」的航天服采用 NASA / LaRC / Advanced Concepts Lab 的 Z2 Spacesuit 模型。
+  本项目解压并重新布置模型，调整了手臂姿态和材质。所绘画面属于艺术化设想。
+  https://science.nasa.gov/3d-resources/z2-spacesuit/
+- 远处星球使用 NASA Earth Observatory 的 Blue Marble: Next Generation 2004 年 7 月地表图，项目中缩放并与程序着色的云层及大气混合。
+  https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/
+  模型与图像用于展示三维场景。NASA 未参与本图鉴的编制，也未对其作出背书。
+- 「异星探索」「云间气球」的岩地材质采用 Poly Haven 的 Rocky Terrain 颜色贴图和法线贴图（CC0）。地形、天空、热气球和其他几何体由程序构建。
+  https://polyhaven.com/a/rocky_terrain
+  https://polyhaven.com/license
+- 「复古旅店」的角色和室内布景均为程序建模，雨夜来客的灯光与街景为程序生成。「玻璃飞散」复用汽车与山路资源，配合独立生成的玻璃碎片与简化的运动模拟。
+- 「霓虹街道」「光影长廊」使用程序构建的几何体、灯光与材质。
+- 「水上鸟居」中的远山、天空、树木、水面与建筑由程序生成，水面使用反射和多尺度波纹。
+- 首页主图为 OpenAI 内置 ImageGen 生成的原创摄影主题插画，文件 assets/cover.webp，2172 × 724 像素。下附本次生成使用的英文提示词。
+Use case: Photorealistic cinematic environmental portrait for the masthead of a cinematography reference website. Create one ultra-wide panoramic film still, 3:1 aspect ratio, full bleed, no letterboxing, no words whatsoever. Beautiful realistic analogue 35mm cinema behind the scenes photography. An adult cinematographer in a rugged black field jacket, short windswept dark hair, seen close from behind at a three quarter back view, silhouetted on the RIGHT operating a sophisticated professional digital cinema camera with rectangular matte box, articulated monitor, rods, cables and large cinema lens on a tripod fluid head. The camera is pointing LEFT into a vast layered hazy mountain valley at dusk. The camera rig on the right third is the hero and sharply detailed, side-on with a thin vivid orange rim light; a soft flare through the metal. Painterly deep atmospheric landscape of overlapping dark cool blue-charcoal mountain ridges at many distances receding into pale amber mist, fine wisps of fog, narrow bands of clouds. A rich strip of vivid burnt orange and apricot sunset and bright hazy sunlight on the horizon behind the camera near 69 percent from the left, fading up into dark storm clouds. Luminous orange to deep charcoal cinematic color grading, organic subtle grain, evocative, understated and art directed like a very high budget adventure film. CRITICAL composition: extra wide horizontal landscape. leave the left 48 percent of the entire frame dark, soft and quiet with shadowed mountains only, suited to white text that will be added later. Camera rig centered at x 68% y 50% (fully visible); operator at x 84% y 52%, cropped at lower torso. Keep important subjects in the central horizontal band between y=20% and y=80% as this will be slightly cropped vertically. Natural, believable photographic equipment and pose. No other people, no visible writing, no watermarks, no graphic design, no added typography or UI overlays.
+
+
+
+## 汽车与山路场景
+
+- 车身源自 [Car Concept](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept)，Eric Chadwick / Darmstadt Graphics Group GmbH，2024，基于 Unity Fan 的公有领域模型。[原始许可](https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/CarConcept/LICENSE.md) 为 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，商标与标志除外。此版本移除含标志的轮胎及车牌贴图与车内组件，简化雨刷和制动组件，压缩模型和纹理，调整车漆、车窗和照明，并为车轮添加旋转。该演示与原作者无关联。
+- 全景环境由 [Kiara 8 Sunset](https://polyhaven.com/a/kiara_8_sunset)（Greg Zaal）及 [Alps Field](https://polyhaven.com/a/alps_field)（Andreas Mischok）调色、转码而来。路面使用 [Asphalt 02](https://polyhaven.com/a/asphalt_02)（Rob Tuytel）。三者均来自 Poly Haven，使用 [CC0 许可](https://polyhaven.com/license)。
+- 车辆解码使用 Three.js 收录的 [meshoptimizer 0.22](https://github.com/zeux/meshoptimizer/tree/v0.22) 解码器。下列为其授权文本。
+
+
+MIT License
+
+Copyright (c) 2016-2024 Arseny Kapoulkine
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+
+Three.js 0.180.0
+
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+mp4-muxer 5.2.2
+
+MIT License
+
+Copyright (c) 2023 Vanilagy
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+影视手法与延伸资料
+=================
+下列外部资料用于查考手法、术语与影片，未将原片、剧照或原声放入演示。每条的独立三维设计、拍摄轨迹和时长均有简化。
+
+102  斯派克·李双轨漂移  /  Double Dolly  /  《马尔科姆·X》 · 斯派克·李
+  美国导演工会｜斯派克·李谈双移动平台
+  https://www.dga.org/craft/dgaq/issues/0801-spring-2008/dga-interview-spike-lee
+
+103  迈克尔·贝英雄环绕  /  Bay Hero Shot  /  《绝地战警》 · 迈克尔·贝
+  /Film｜《绝地战警》的低角度环绕镜头
+  https://www.slashfilm.com/899094/how-michael-bays-signature-shot-saved-bad-boys-from-sony/
+
+104  斯皮尔伯格式反应推进  /  Spielberg Face  /  《侏罗纪公园》 · 史蒂文·斯皮尔伯格
+  The A.V. Club｜《侏罗纪公园》与 Spielberg Face
+  https://www.avclub.com/jurassic-park-gave-the-whole-world-the-spielberg-face-1844693112
+
+105  库布里克式中轴推进  /  One-Point Push-In  /  《闪灵》 · 斯坦利·库布里克
+  美国电影摄影师协会｜加勒特·布朗回顾《闪灵》
+  https://theasc.com/article/steadicam-shining-revisited/
+
+106  韦斯·安德森式横移  /  Lateral Tracking  /  《月升王国》 · 韦斯·安德森
+  KQED｜《月升王国》开场的横向调度
+  https://www.kqed.org/arts/95959/moonrise_kingdom_quirk_and_an_earnest_heart
+
+113  山姆·雷米恶灵视角  /  Force Cam  /  《鬼玩人》 · 山姆·雷米
+  Book of the Dead｜《鬼玩人》摄影师蒂姆·菲洛访谈
+  https://bookofthedead.ws/website/interviews_tim_philo.html
+
+114  莱昂内式升臂揭景  /  Crane Reveal  /  《西部往事》 · 赛尔乔·莱昂内
+  Screening the Past｜莱昂内的车站升臂揭示
+  https://www.screeningthepast.com/issue-10-first-release/aldrich-leone-and-vera-cruz-style-and-substance-over-the-border/
+
+115  芬奇式虚拟穿越  /  Impossible Shot  /  《战栗空间》 · 大卫·芬奇
+  befores & afters｜《战栗空间》的虚拟摄影
+  https://beforesandafters.com/2022/03/30/david-had-the-picture-of-the-movie-in-his-head/
+
+119  黑泽明式长焦追摇  /  Telephoto Pan  /  《七武士》 · 黑泽明
+  美国导演工会｜黑泽明与《七武士》的动作摄影
+  https://www.dga.org/craft/dgaq/issues/0603-fall-2006/dvd-classics-akira-kurosawa
+
+121  希区柯克式摇臂寻物  /  Crane to Close-Up  /  《美人计》 · 阿尔弗雷德·希区柯克
+  Criterion｜《美人计》从大厅到钥匙的运镜
+  https://www.criterion.com/current/posts/6156-how-hitchcock-pulled-off-a-shot-for-the-ages
+
+126  诺兰式旋转空间  /  Rotating Hallway  /  《盗梦空间》 · 克里斯托弗·诺兰
+  美国电影摄影师协会｜《盗梦空间》摄影幕后
+  https://theasc.com/article/dream-thieves-wally-pfister-asc-and-christopher-nolan-on-inception/
+
+127  穆瑙式醉步主观  /  Unchained Camera  /  《最卑贱的人》 · F·W·穆瑙
+  加州大学出版社｜德国默片与摄影机运动 · PDF
+  https://content.ucpress.edu/pages/10054/10054.ch03.pdf#page=8
+
+010  希区柯克变焦  /  Dolly Zoom In  /  《迷魂记》 · 阿尔弗雷德·希区柯克
+  Videomaker｜《迷魂记》和《大白鲨》的移动变焦
+  https://www.videomaker.com/article/c10/15388-camera-moves-back-to-basics/
+
+022  水平甩镜  /  Whip Pan  /  《穿越大吉岭》 · 韦斯·安德森
+  Videomaker｜韦斯·安德森的摄影与调度
+  https://www.videomaker.com/how-to/directing/storytelling/what-can-we-learn-from-the-wes-anderson-style/
+
+066  昆汀式急推变焦  /  Crash Zoom  /  《杀死比尔》 · 昆汀·塔伦蒂诺
+  StudioBinder｜昆汀的镜头设计
+  https://www.studiobinder.com/blog/shot-lists-quentin-tarantino/
+
+070  反向希区柯克变焦  /  Dolly Zoom Out  /  《大白鲨》 · 史蒂文·斯皮尔伯格
+  Videomaker｜《大白鲨》中的移动变焦
+  https://www.videomaker.com/article/c18/19900201-techniques-from-10-famous-filmmakers/
+
+107  斯诺里胸前反拍  /  SnorriCam  /  《梦之安魂曲》 · 达伦·阿伦诺夫斯基
+  StudioBinder｜阿伦诺夫斯基的摄影手法
+  https://www.studiobinder.com/blog/darren-aronofsky-movies-directing-styles/
+
+111  斯坦尼康低位跟拍  /  Steadicam Low Mode  /  《闪灵》 · 斯坦利·库布里克
+  美国电影摄影师协会｜加勒特·布朗回顾《闪灵》
+  https://theasc.com/article/steadicam-shining-revisited/
+
+120  贴水线视角  /  Waterline Shot  /  《大白鲨》 · 史蒂文·斯皮尔伯格
+  美国电影摄影师协会｜比尔·巴特勒谈《大白鲨》
+  https://theasc.com/article/bill-butler-asc-on-his-transition-from-tape-to-film-to-jaws/
+
+128  希区柯克变焦·垂直俯冲  /  Vertical Dolly Zoom  /  《迷魂记》 · 阿尔弗雷德·希区柯克
+  StudioBinder｜移动变焦与眩晕感
+  https://www.studiobinder.com/blog/best-dolly-zoom-vertigo-effect/
+
+149  车载摇臂追车  /  Edge Arm  /  《疯狂的麦克斯4》 · 乔治·米勒
+  M&E｜摄影指导约翰·希尔谈狂暴之路
+  https://mande.net/btl/awards/contender-cinematographer-john-seale-mad-max-fury-road/
+
+112  斯科塞斯式科帕长镜  /  Copa Shot  /  《好家伙》 · 马丁·斯科塞斯
+  美国电影摄影师协会｜《好家伙》的夜总会长镜头
+  https://theasc.com/news/in-memoriam-michael-ballhaus-asc-1935-2017/
+
+116  卡隆式环境长镜  /  Immersive Long Take  /  《人类之子》 · 阿方索·卡隆
+  美国电影摄影师协会｜《人类之子》摄影幕后
+  https://theasc.com/article/children-of-men-humanitys-last-hope/
+
+122  威尔斯式摇臂长镜  /  Crane Long Take  /  《历劫佳人》 · 奥逊·威尔斯
+  美国电影摄影师协会｜摇臂与《历劫佳人》
+  https://theasc.com/article/presidents-desk-the-cranes-are-flying/
+
+123  一镜到底  /  The Oner  /  《俄罗斯方舟》 · 亚历山大·索科洛夫
+  英国电影协会｜冬宫与《俄罗斯方舟》
+  https://www.bfi.org.uk/lists/10-great-films-set-museums
+
+124  伪一镜到底  /  Stitched Long Take  /  《1917》 · 萨姆·门德斯
+  StudioBinder｜《1917》长镜头幕后
+  https://www.studiobinder.com/blog/how-was-1917-filmed/
+
+125  边走边谈  /  Walk and Talk  /  《白宫风云》 · 艾伦·索金
+  StudioBinder｜边走边谈的调度
+  https://www.studiobinder.com/blog/what-is-walk-and-talk/
+
+083  第一人称奔跑主观镜头  /  Running POV  /  《月光光心慌慌》 · 约翰·卡朋特
+  StudioBinder｜主观镜头
+  https://www.studiobinder.com/blog/point-of-view-shot-camera-movement-angles/
+
+084  荷兰角倾转  /  Dutch Angle  /  《第三人》 · 卡罗尔·里德
+  StudioBinder｜荷兰角的来历和用法
+  https://www.studiobinder.com/blog/dutch-angle-shot-camera-movement/
+
+110  昆汀后备厢视角  /  Trunk Shot  /  《低俗小说》 · 昆汀·塔伦蒂诺
+  /Film｜昆汀·塔伦蒂诺的后备厢视角
+  https://www.slashfilm.com/1135027/things-you-need-to-know-about-quentin-tarantinos-filmmaking/
+
+118  小津榻榻米机位  /  Tatami Shot  /  《东京物语》 · 小津安二郎
+  英国电影协会｜《东京物语》的低机位构图
+  https://www.bfi.org.uk/features/tokyo-story-anatomy-classic
+
+129  上帝视角  /  God’s Eye View  /  俯拍与空间关系
+  StudioBinder｜机位与拍摄角度
+  https://www.studiobinder.com/videos/camera-angles-explained/
+
+130  虫眼视角  /  Worm’s Eye View  /  仰拍与尺度感
+  StudioBinder｜机位与拍摄角度
+  https://www.studiobinder.com/videos/camera-angles-explained/
+
+117  德帕尔玛式分区对焦  /  Split Diopter  /  《情枭的黎明》 · 布莱恩·德帕尔玛
+  美国电影摄影师协会｜《情枭的黎明》的分区近摄镜
+  https://theasc.com/post/shot-craft/a-closer-look-at-close-up-attachments/
+
+131  拉焦转移  /  Rack Focus  /  景深与视线引导
+  StudioBinder｜焦点转移
+  https://www.studiobinder.com/blog/rack-focus-shot-camera-movement-angles/
+
+132  移轴微缩  /  Tilt-Shift Miniature  /  移轴与微缩错觉
+  Adobe｜移轴摄影与微缩景观
+  https://www.adobe.com/uk/creativecloud/photography/discover/tilt-shift-photography.html
+
+133  威尔斯式深焦调度  /  Deep Focus  /  《公民凯恩》 · 奥逊·威尔斯
+  美国电影摄影师协会｜《公民凯恩》的摄影
+  https://theasc.com/article/realism-for-citizen-kane/
+
+134  鱼眼推进  /  Fisheye Push-In  /  《宠儿》 · 欧格斯·兰斯莫斯
+  美国电影摄影师协会｜《宠儿》的镜头选择
+  https://theasc.com/article/royal-trappings-the-favourite/
+
+135  探针微距穿行  /  Probe Lens  /  探针镜头与产品摄影
+  老蛙｜24 mm 探针微距电影镜头
+  https://www.laowalenses.ca/product/24mm-f-14-probe-cine/
+
+101  子弹时间  /  Bullet Time  /  《黑客帝国》 · 沃卓斯基姐妹
+  WIRED｜《黑客帝国》子弹时间幕后
+  https://www.wired.com/story/the-matrix-legacy-book-excerpt/
+
+108  王家卫式抽帧拖影  /  Step Printing  /  《重庆森林》 · 王家卫
+  Tyneside Cinema｜《重庆森林》的抽帧印片
+  https://tynesidecinema.co.uk/news/loneliness-and-heartbreak-in-chungking-express/
+
+137  扎克·施奈德式变速  /  Speed Ramping  /  《斯巴达300勇士》 · 扎克·施奈德
+  StudioBinder｜速度渐变与动作戏
+  https://www.studiobinder.com/blog/how-to-speed-ramp-in-premiere/
+
+138  吴宇森式升格慢动作  /  Slow Motion  /  《喋血双雄》 · 吴宇森
+  Criterion｜《喋血双雄》的慢动作
+  https://www.criterion.com/films/231
+
+139  降格快动作  /  Undercranking  /  帧率与银幕速度
+  StudioBinder｜拍摄帧率与播放速度
+  https://www.studiobinder.com/blog/video-frame-rate/
+
+140  大范围移动延时  /  Hyperlapse  /  移动延时与昼夜变化
+  StudioBinder｜延时摄影
+  https://www.studiobinder.com/blog/how-to-make-a-time-lapse-video/
+
+141  特吕弗式定格结尾  /  Freeze Frame  /  《四百击》 · 弗朗索瓦·特吕弗
+  StudioBinder｜凝视镜头与《四百击》
+  https://www.studiobinder.com/blog/movies-that-break-the-fourth-wall/
+
+142  逆向摄影  /  Reverse Motion  /  《记忆碎片》 · 克里斯托弗·诺兰
+  Cinephilia & Beyond｜诺兰与《记忆碎片》
+  https://cinephiliabeyond.org/lived-all-our-best-times-left-with-the-worst-christopher-nolans-memento/
+
+109  希区柯克式藏切  /  Hidden Cut  /  《夺魂索》 · 阿尔弗雷德·希区柯克
+  Kinema｜《夺魂索》的转场与叙事 · PDF
+  https://openjournals.uwaterloo.ca/index.php/kinema/article/download/1207/1504
+
+136  赖特式快切蒙太奇  /  Rapid-Fire Montage  /  《热血警探》 · 埃德加·赖特
+  DigitalFilms｜《热血警探》剪辑师访谈
+  https://digitalfilms.wordpress.com/2007/06/16/interview-with-hot-fuzz-editor-chris-dickens/
+
+143  图形匹配剪辑  /  Graphic Match  /  《2001太空漫游》 · 斯坦利·库布里克
+  StudioBinder｜匹配剪辑与视觉衔接
+  https://www.studiobinder.com/blog/match-cuts-creative-transitions-examples/
+
+144  动作匹配剪辑  /  Match on Action  /  连续性剪辑与动作衔接
+  StudioBinder｜连续性剪辑与动作切点
+  https://www.studiobinder.com/blog/what-is-continuity-editing-in-film/
+
+145  甩镜转场  /  Whip Pan Transition  /  甩摇与动势衔接
+  StudioBinder｜电影转场实例
+  https://www.studiobinder.com/videos/scene-transitions-explained/
+
+146  戈达尔式跳切  /  Jump Cut  /  《精疲力尽》 · 让-吕克·戈达尔
+  StudioBinder｜跳切的用法
+  https://www.studiobinder.com/blog/what-is-a-jump-cut/
+
+147  叠化推进  /  Cross Dissolve  /  叠化与时间过渡
+  StudioBinder｜电影转场实例
+  https://www.studiobinder.com/videos/scene-transitions-explained/
+
+148  德帕尔玛式分屏  /  Split Screen  /  《魔女嘉莉》 · 布莱恩·德帕尔玛
+  StudioBinder｜分屏叙事
+  https://www.studiobinder.com/blog/split-screen-film-examples/
+
+150  过肩正反打  /  Over-the-Shoulder  /  对话场面与轴线
+  StudioBinder｜过肩构图与正反打
+  https://www.studiobinder.com/camera-shots/framing/over-the-shoulder-shot/
